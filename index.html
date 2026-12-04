@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site pessoal de Ryan De Castro Barbosa.">
+  <title>Ryan De Castro Barbosa | Meu espaço</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#inicio">RYAN<span>.</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#interesses">Interesses</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#objetivos">Objetivos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">MEU ESPAÇO NA INTERNET</p>
+        <h1>Ryan De Castro<br><span>Barbosa.</span></h1>
+        <p class="location">15 anos <span>•</span> Osasco, São Paulo</p>
+        <p class="intro">Tecnologia, criatividade e ideias que saem do papel.</p>
+        <a class="primary-link" href="#projetos">Conheça meus projetos <span>↗</span></a>
+      </div>
+      <div class="portrait-wrap">
+        <!-- Coloque sua foto em images/foto-principal.jpg -->
+        <img class="portrait" src="images/foto-principal.jpg" alt="Foto principal de Ryan"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <div class="portrait-placeholder" aria-label="Espaço reservado para sua foto">SUA FOTO AQUI</div>
+        <div class="portrait-caption">UM POUCO SOBRE MIM</div>
+      </div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="section-heading">
+        <p class="eyebrow">01 / QUEM SOU</p>
+        <h2>Sobre mim<span>.</span></h2>
+      </div>
+      <div class="section-content">
+        <p>Tenho 15 anos, moro em Osasco, São Paulo, e sou alguém que gosta de explorar coisas novas, principalmente quando o assunto é tecnologia.</p>
+        <p>Gosto de programação, jogos e edição de vídeos. Sempre que encontro algo interessante, gosto de entender como funciona, testar ideias e descobrir até onde consigo chegar.</p>
+        <p>Ainda tenho muito para aprender e experimentar, mas gosto de aproveitar cada oportunidade para evoluir, criar coisas novas e transformar minhas ideias em projetos.</p>
+      </div>
+    </section>
+
+    <section class="section" id="interesses">
+      <div class="section-heading">
+        <p class="eyebrow">02 / O QUE EU CURTO</p>
+        <h2>Meus interesses<span>.</span></h2>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card"><span class="card-number">01</span><div class="interest-icon">⌘</div><h3>Tecnologia</h3><p>Novidades, ferramentas e tudo que envolve o mundo digital.</p></article>
+        <article class="interest-card"><span class="card-number">02</span><div class="interest-icon">{ }</div><h3>Programação</h3><p>Aprender na prática, testar possibilidades e criar soluções.</p></article>
+        <article class="interest-card"><span class="card-number">03</span><div class="interest-icon">▶</div><h3>Jogos</h3><p>Games que divertem, desafiam e inspiram novas ideias.</p></article>
+        <article class="interest-card"><span class="card-number">04</span><div class="interest-icon">✳</div><h3>Edição de vídeos</h3><p>Montar cenas, trabalhar efeitos e dar vida a ideias visuais.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="section-heading">
+        <p class="eyebrow">03 / COISAS QUE EU CRIEI</p>
+        <h2>Meus projetos<span>.</span></h2>
+        <p class="section-note">Alguns trabalhos e experiências que fazem parte do que venho aprendendo.</p>
+      </div>
+      <article class="project-card">
+        <div class="project-topline"><span>PROJETO 01</span><span>MOTION DESIGN · ALIGHT MOTION</span></div>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata">
+            <source src="videos/nike-dunk-motion.mp4" type="video/mp4">
+            Seu navegador não consegue reproduzir este vídeo.
+          </video>
+        </div>
+        <div class="project-info">
+          <div><h3>Nike Dunk — Motion Design</h3><p>Um trabalho autoral de motion design que fiz no Alight Motion, explorando movimento, efeitos e composição visual.</p></div>
+          <span class="project-tag">Edição de vídeo</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section goals" id="objetivos">
+      <div class="section-heading">
+        <p class="eyebrow">04 / O QUE VEM PELA FRENTE</p>
+        <h2>Meus objetivos<span>.</span></h2>
+      </div>
+      <div class="goal-content">
+        <p>Quero continuar aprendendo, melhorar minhas habilidades com tecnologia e programação e tirar mais ideias do papel. Sei que isso acontece aos poucos, com curiosidade, prática e vontade de fazer.</p>
+        <span class="goal-mark">SEMPRE EM MOVIMENTO ↗</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#inicio">RYAN<span>.</span></a>
+    <p>Feito por mim, com ideias e curiosidade. © <span id="year">2026</span></p>
+    <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
